@@ -17,7 +17,7 @@ class User(AbstractUser):
 
 class Student(models.Model):
 
-    age=models.CharField(max_length=2,blank=True)
+    age=models.CharField(max_length=3,blank=True)
 
     GENDER_CHOICES=(
         ("male","male"),
