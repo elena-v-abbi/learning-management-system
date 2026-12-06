@@ -141,4 +141,4 @@ EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 
 EMAIL_HOST_USER = 'your email'
-EMAIL_HOST_PASSWORD = 'zkud gvpk omca mhml'
+EMAIL_HOST_PASSWORD = 'password'
