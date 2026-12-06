@@ -19,7 +19,7 @@ from django.urls import path
 from accounts.views import UserCreateView, FacultyProfileView
 from rest_framework.authtoken.views import obtain_auth_token
 from courses.views import CourseListCreateView,CourseDetailView,ModuleCreateView,LessonCreateView,LessonRetrieveUpdateDeleteView
-
+from enrollment.views import EnrollmentListCreateView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -32,4 +32,5 @@ urlpatterns = [
     path('courses/<int:pk>/modules/', ModuleCreateView.as_view()),
     path('modules/<int:pk>/lessons/', LessonCreateView.as_view()),
     path('lessons/<int:pk>/', LessonRetrieveUpdateDeleteView.as_view()),
+    path('enroll/',EnrollmentListCreateView.as_view()),
 ]

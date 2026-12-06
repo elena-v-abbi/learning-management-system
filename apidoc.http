@@ -3,11 +3,11 @@ POST http://127.0.0.1:8000/register/
 Content-Type: application/json
 
 {
-    "username": "Ria",
+    "username": "Mariaah",
     "password": "password@123",
-    "email": "ria@gmail.com",
-    "phone": "1234567899",
-    "role": "Faculty"
+    "email": "mariaa@gmail.com",
+    "phone": "1234534779",
+    "role": "Student"
 }
 
 ### Login to get token
@@ -15,7 +15,7 @@ POST http://127.0.0.1:8000/login/
 Content-Type: application/json
 
 {
-    "username": "Ria",
+    "username": "Mariaah",
     "password": "password@123"
 }
 
@@ -106,3 +106,22 @@ Authorization: Token 636243c42dfed32085ae7e71d29d1d012973e67e
 ### 17. Delete a Lesson
 DELETE http://127.0.0.1:8000/lessons/1/
 Authorization: Token 636243c42dfed32085ae7e71d29d1d012973e67e
+
+
+#api call for create enrollment
+###
+POST http://127.0.0.1:8000/enroll/
+Content-Type: application/json
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
+
+{
+  "course":2
+}
+
+
+
+#api call for list enrollment
+###
+GET http://127.0.0.1:8000/enroll/
+Content-Type: application/json
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
