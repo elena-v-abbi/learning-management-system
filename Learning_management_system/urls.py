@@ -20,6 +20,7 @@ from accounts.views import UserCreateView, FacultyProfileView
 from rest_framework.authtoken.views import obtain_auth_token
 from courses.views import CourseListCreateView,CourseDetailView,ModuleCreateView,LessonCreateView,LessonRetrieveUpdateDeleteView
 from enrollment.views import EnrollmentListCreateView
+from reviews.views import ReviewListCreateView, ReviewRetrieveUpdateDeleteView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -29,8 +30,14 @@ urlpatterns = [
 
     path('courses/', CourseListCreateView.as_view()),
     path('courses/<int:pk>/', CourseDetailView.as_view()),
+
     path('courses/<int:pk>/modules/', ModuleCreateView.as_view()),
+
     path('modules/<int:pk>/lessons/', LessonCreateView.as_view()),
     path('lessons/<int:pk>/', LessonRetrieveUpdateDeleteView.as_view()),
+
     path('enroll/',EnrollmentListCreateView.as_view()),
+
+    path('reviews/', ReviewListCreateView.as_view()),
+    path('reviews/<int:pk>/', ReviewRetrieveUpdateDeleteView.as_view()),
 ]

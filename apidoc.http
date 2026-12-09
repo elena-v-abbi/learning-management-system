@@ -125,3 +125,40 @@ Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
 GET http://127.0.0.1:8000/enroll/
 Content-Type: application/json
 Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
+
+
+
+# add a review
+###
+POST http://127.0.0.1:8000/reviews/
+Content-Type: application/json
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
+
+{
+    "course": 2,
+    "rating": 4.5,
+    "feedback": "Very useful course"
+}
+
+
+###
+# all reviews
+GET http://127.0.0.1:8000/reviews/
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
+
+# update a review
+###
+PUT http://127.0.0.1:8000/reviews/1/
+Content-Type: application/json
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
+
+{
+    "course": 2,
+    "rating": 5,
+    "feedback": "Excellent course. I learned a lot!"
+}
+
+# delete a review
+###
+DELETE http://127.0.0.1:8000/reviews/1/
+Authorization: Token 6d1cce4bcda8c85c2fde529b7ecfe729afa0c646
